@@ -8,7 +8,7 @@ A Balatro mod that adds the dumbest ideas for jokers that you could possibly thi
 ## Installation
 1. Download the latest `.zip` from the **[Releases page](../../releases)**.
 2. Extract the folder into your Balatro Mods directory (`%AppData%\Roaming\Balatro\Mods`).
-3. Make sure you have **Steamodded** and **Lovely** installed.of.
+3. Make sure you have **Steamodded** and **Lovely** installed.
 
 ## Features:
 * 21 Jokers 
