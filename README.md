@@ -5,6 +5,9 @@
 
 A Balatro mod that adds the dumbest ideas for jokers that you could possibly think of.
 
+> [!WARNING]
+> **Compatibility Disclaimer:** This mod has not been tested alongside other content mods and may cause crashes or unexpected behavior when used with other mods enabled.
+
 ## Installation
 1. Download the latest `.zip` from the **[Releases page](../../releases)**.
 2. Extract the folder into your Balatro Mods directory (`%AppData%\Roaming\Balatro\Mods`).
