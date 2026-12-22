@@ -14,7 +14,8 @@ A Balatro mod that adds the dumbest ideas for jokers that you could possibly thi
 3. Make sure you have the latest versions of **Steamodded** and **Lovely** installed.
 
 ## Features:
-* 21 Jokers 
+* 21 Jokers
+* 4 sound effects
 
 That's it so far :P
 
