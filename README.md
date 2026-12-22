@@ -10,7 +10,7 @@ A Balatro mod that adds the dumbest ideas for jokers that you could possibly thi
 
 ## Installation
 1. Download the latest `.zip` from the **[Releases page](../../releases)**.
-2. Extract the folder into your Balatro Mods directory (`%AppData%\Roaming\Balatro\Mods`).
+2. Extract the folder into your Balatro Mods directory (`%AppData%\Roaming\Balatro\Mods\theworstjokers`).
 3. Make sure you have the latest versions of **Steamodded** and **Lovely** installed.
 
 ## Features:
