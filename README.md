@@ -1,7 +1,7 @@
 # The Worst Jokers
 **Current version:** `v0.1.0-beta.1`
 
-### Created by Axel and TreeandsTacos
+### Created by Axel and TreesandTacos
 
 A Balatro mod that adds the dumbest ideas for jokers that you could possibly think of.
 
